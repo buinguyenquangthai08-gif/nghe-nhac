@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OmniAudio</string>
+    <string name="initializing_engine">Initializing Rust Core…</string>
+    <string name="engine_ready_format">Rust Core v%1$s (%2$s)\nSQLite %3$s\nPlatforms: %4$s</string>
+    <string name="engine_error_format">Core error: %1$s</string>
+</resources>

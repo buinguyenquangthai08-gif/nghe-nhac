@@ -1,0 +1,47 @@
+[package]
+name = "omniaudio_core"
+version = "0.1.0"
+edition = "2021"
+description = "Ultra-lightweight Rust core engine for OmniAudio (YouTube, SoundCloud, TikTok, Spotify bridge)"
+
+[lib]
+name = "omniaudio_core"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "uniffi-bindgen"
+path = "src/bin/uniffi-bindgen.rs"
+required-features = ["bindgen-cli"]
+
+[features]
+default = []
+# Enable only when generating Kotlin bindings via `cargo run --features bindgen-cli --bin uniffi-bindgen`
+bindgen-cli = ["uniffi/cli"]
+
+[dependencies]
+# Minimal tokio runtime: single/dual-worker IO + macros + net + time (backoff/timeouts)
+tokio = { version = "1", default-features = false, features = ["rt", "rt-multi-thread", "macros", "net", "time"] }
+
+# Pure-Rust TLS (rustls + webpki roots) — NEVER use openssl for Android NDK compatibility
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "gzip", "deflate"] }
+
+# Local SQLite persistence with bundled SQLite C amalgamation (zero system library dependency)
+rusqlite = { version = "0.32", features = ["bundled"] }
+
+# Serialization & data helpers
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+url = "2"
+regex-lite = "0.1"
+thiserror = "1"
+uuid = { version = "1", features = ["v4"] }
+
+# UniFFI proc-macro bridge for clean Kotlin struct/enum/error/object bindings
+uniffi = { version = "0.28" }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
