@@ -51,7 +51,7 @@ jobs:
           workspaces: "rust-core -> target"
 
       - name: Install cargo-ndk
-        uses: taiki-e/install-action@cargo-ndk
+        run: cargo install cargo-ndk --locked
 
       - name: Cross-compile rust-core for arm64-v8a
         working-directory: rust-core
