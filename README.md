@@ -19,7 +19,7 @@ Supported platforms:
 - [x] **Milestone 1:** Project skeleton, UniFFI bridge, Android shell skeleton, GitHub Actions CI workflow
 - [x] **Milestone 2:** 4-platform Rust extractor engine + SQLite playlist CRUD & unit/live tests
 - [x] **Milestone 3:** Android `MediaSessionService` + ExoPlayer with custom HTTP headers & Game Mode AudioFocus
-- [ ] **Milestone 4:** 3-screen minimalist dark UI, R8/release optimization, and CI APK verification
+- [x] **Milestone 4:** 3-screen minimalist dark UI, R8/release optimization, and CI APK verification
 
 ## Local Verification (Rust Core)
 

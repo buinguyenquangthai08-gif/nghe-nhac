@@ -1,7 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">OmniAudio</string>
-    <string name="initializing_engine">Initializing Rust Core…</string>
-    <string name="engine_ready_format">Rust Core v%1$s (%2$s)\nSQLite %3$s\nPlatforms: %4$s</string>
-    <string name="engine_error_format">Core error: %1$s</string>
+    <string name="tab_playlists">Playlists</string>
+    <string name="tab_import">Import Link</string>
+    <string name="tab_now_playing">Đang phát</string>
+
+    <string name="btn_create_playlist">+ Tạo</string>
+    <string name="btn_rename">Đổi tên</string>
+    <string name="btn_delete">Xóa</string>
+    <string name="btn_paste">Dán</string>
+    <string name="btn_analyze">Phân tích link</string>
+    <string name="btn_import_merge">Nhập &amp; Gộp</string>
+    <string name="btn_cancel">Hủy</string>
+    <string name="btn_save">Lưu</string>
+
+    <string name="hint_paste_url">Dán link YouTube, SoundCloud, Spotify hoặc TikTok…</string>
+    <string name="hint_playlist_name">Tên playlist mới</string>
+    <string name="import_subtitle">Hỗ trợ bài lẻ &amp; playlist/album/collection cả 4 nền tảng (không cần API key).</string>
+    <string name="import_mode_new">Tạo playlist mới</string>
+    <string name="import_mode_existing">Gộp vào playlist có sẵn</string>
+    <string name="import_no_url">Vui lòng dán URL trước.</string>
+    <string name="import_analyzing">Đang phân tích liên kết…</string>
+    <string name="empty_playlists">Chưa có playlist nào. Tạo mới hoặc vào tab Import Link.</string>
+    <string name="empty_tracks">Playlist chưa có bài hát nào.</string>
+    <string name="empty_queue">Chưa có hàng đợi phát.</string>
+
+    <string name="nothing_playing">Chưa phát bài nào</string>
+    <string name="queue_header">Hàng đợi phát</string>
+    <string name="settings_header">Cài đặt nhanh &amp; OriginOS</string>
+    <string name="game_mode_title">Game Mode AudioFocus</string>
+    <string name="game_mode_desc">Bật để nghe nhạc song song cùng âm thanh game không bị tạm dừng.</string>
+    <string name="btn_battery_opt">Tối ưu hóa pin (Chống tắt ngầm)</string>
+    <string name="btn_autostart">Tự khởi chạy / Quyền chạy nền (App Info)</string>
+    <string name="battery_already_ignored">Đã tắt giới hạn pin cho OmniAudio</string>
+    <string name="preview_badge">30s</string>
+    <string name="refreshing_stream">Đang làm mới luồng phát…</string>
+    <string name="shuffle_off">Trộn: Tắt</string>
+    <string name="shuffle_on">Trộn: Bật</string>
+    <string name="repeat_off">Lặp: Tắt</string>
+    <string name="repeat_all">Lặp: Tất cả</string>
+    <string name="repeat_one">Lặp: 1 bài</string>
 </resources>

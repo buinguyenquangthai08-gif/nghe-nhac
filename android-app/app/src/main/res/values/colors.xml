@@ -2,7 +2,17 @@
 <resources>
     <color name="bg_primary">#0B0D10</color>
     <color name="bg_surface">#14181E</color>
+    <color name="bg_elevated">#1D232C</color>
+    <color name="divider">#262D38</color>
     <color name="text_primary">#F2F4F8</color>
     <color name="text_secondary">#9AA4B2</color>
     <color name="accent_primary">#3B82F6</color>
+    <color name="accent_soft">#1E3A5F</color>
+    <color name="status_warning">#F59E0B</color>
+    <color name="status_warning_bg">#2E2312</color>
+    <color name="status_danger">#EF4444</color>
+    <color name="badge_youtube">#DC2626</color>
+    <color name="badge_soundcloud">#EA580C</color>
+    <color name="badge_spotify">#16A34A</color>
+    <color name="badge_tiktok">#0891B2</color>
 </resources>

@@ -616,7 +616,7 @@ class PlaybackService : MediaSessionService() {
     }
 
     companion object {
-        private const val AUDIO_TARGET_BUFFER_BYTES = 3 * 1024 * 1024 // 3 MB ceiling
+        private const val AUDIO_TARGET_BUFFER_BYTES = 4 * 1024 * 1024 // 4 MB ceiling
         private const val MAX_REFRESH_RETRIES = 2
         private const val POSITION_POLL_INTERVAL_MS = 500L
         private const val PREVIOUS_RESTART_THRESHOLD_MS = 3_000L
