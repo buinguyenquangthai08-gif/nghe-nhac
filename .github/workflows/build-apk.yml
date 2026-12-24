@@ -65,10 +65,13 @@ jobs:
       - name: Generate UniFFI Kotlin bindings
         working-directory: rust-core
         run: |
+          cargo build --lib
           cargo run --features bindgen-cli --bin uniffi-bindgen -- generate \
-            --library "target/${{ env.RUST_TARGET }}/release/libomniaudio_core.so" \
+            --library target/debug/libomniaudio_core.so \
             --language kotlin \
             --out-dir ../android-app/app/src/main/java
+          test -s ../android-app/app/src/main/java/uniffi/omniaudio_core/omniaudio_core.kt
+          ls -lh ../android-app/app/src/main/java/uniffi/omniaudio_core/omniaudio_core.kt
 
       - name: Run Rust unit tests (host)
         working-directory: rust-core
